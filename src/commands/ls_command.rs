@@ -1,10 +1,8 @@
-use std::fmt::format;
 use std::fs::{self};
-use std::panic::resume_unwind;
 use std::path::Path;
 
 use chrono::{DateTime, Local};
-use colored::{ColoredString, Colorize};
+use colored::Colorize;
 use file_owner::PathExt;
 use unix_perms::display_permissions;
 
